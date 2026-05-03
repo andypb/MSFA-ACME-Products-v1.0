@@ -1,0 +1,7 @@
+### macOS template
+# General
+.DS_Store
+build
+.gradle
+*.iml
+
